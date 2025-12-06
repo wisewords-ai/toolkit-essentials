@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  toolkit-web:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./index.html:/app/index.html:ro
+      - ./1_AI_ML.zip:/app/1_AI_ML.zip:ro
+      - ./2_Data_Analysis.zip:/app/2_Data_Analysis.zip:ro
+      - ./3_Databases.zip:/app/3_Databases.zip:ro
+      - ./4_DevOps.zip:/app/4_DevOps.zip:ro
+      - ./5_Web_Development.zip:/app/5_Web_Development.zip:ro
+      - ./6_Cybersecurity.zip:/app/6_Cybersecurity.zip:ro
+      - ./7_CMS.zip:/app/7_CMS.zip:ro
+      - ./8_Project_Management.zip:/app/8_Project_Management.zip:ro
+      - ./9_Automation.zip:/app/9_Automation.zip:ro
+      - ./10_Cloud.zip:/app/10_Cloud.zip:ro
+      - ./toolkit_index.zip:/app/toolkit_index.zip:ro
+    restart: always

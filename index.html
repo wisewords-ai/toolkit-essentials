@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boîte à Outils Logicielle - Téléchargements</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        .info-box {
+            background: #f0f4ff;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+        .downloads {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .download-card {
+            background: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            transition: all 0.3s ease;
+        }
+        .download-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+            transform: translateY(-2px);
+        }
+        .download-card h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        .download-card .size {
+            color: #999;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+        .download-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .download-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+        .category-badge {
+            display: inline-block;
+            background: #e0e7ff;
+            color: #667eea;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin-bottom: 10px;
+        }
+        .footer {
+            text-align: center;
+            color: #999;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📦 Boîte à Outils Logicielle</h1>
+        <p class="subtitle">Collection de 28 outils essentiels répartis en 10 catégories</p>
+        
+        <div class="info-box">
+            <strong>ℹ️ Information:</strong> Chaque archive contient les métadonnées, scripts d'installation et code source complet (avec historique Git) pour les outils de sa catégorie.
+        </div>
+
+        <h2 style="margin-bottom: 20px; color: #333;">Téléchargements par Catégorie</h2>
+        <div class="downloads">
+            <div class="download-card">
+                <span class="category-badge">3 outils</span>
+                <h3>1️⃣ IA & Machine Learning</h3>
+                <p class="size">243 MB</p>
+                <a href="1_AI_ML.zip" class="download-link">Télécharger</a>
+            </div>
+
+            <div class="download-card">
+                <span class="category-badge">3 outils</span>
+                <h3>2️⃣ Analyse de Données</h3>
+                <p class="size">119 MB</p>
+                <a href="2_Data_Analysis.zip" class="download-link">Télécharger</a>
+            </div>
+
+            <div class="download-card">
+                <span class="category-badge">3 outils</span>
+                <h3>3️⃣ Bases de Données</h3>
+                <p class="size">99 MB</p>
+                <a href="3_Databases.zip" class="download-link">Télécharger</a>
+            </div>
+
+            <div class="download-card">
+                <span class="category-badge">3 outils</span>
+                <h3>4️⃣ DevOps & Infrastructure</h3>
+                <p class="size">86 MB</p>
+                <a href="4_DevOps.zip" class="download-link">Télécharger</a>
+            </div>
+
+            <div class="download-card">
+                <span class="category-badge">3 outils</span>
+                <h3>5️⃣ Développement Web</h3>
+                <p class="size">136 MB</p>
+                <a href="5_Web_Development.zip" class="download-link">Télécharger</a>
+            </div>
+
+            <div class="download-card">
+                <span class="category-badge">2 outils</span>
+                <h3>6️⃣ Cybersécurité</h3>
+                <p class="size">164 MB</p>
+                <a href="6_Cybersecurity.zip" class="download-link">Télécharger</a>
+            </div>
+
+            <div class="download-card">
+                <span class="category-badge">2 outils</span>
+                <h3>7️⃣ Gestion de Contenu</h3>
+                <p class="size">166 MB</p>
+                <a href="7_CMS.zip" class="download-link">Télécharger</a>
+            </div>
+
+            <div class="download-card">
+                <span class="category-badge">2 outils</span>
+                <h3>8️⃣ Gestion de Projet</h3>
+                <p class="size">380 MB</p>
+                <a href="8_Project_Management.zip" class="download-link">Télécharger</a>
+            </div>
+
+            <div class="download-card">
+                <span class="category-badge">3 outils</span>
+                <h3>9️⃣ Automatisation</h3>
+                <p class="size">227 MB</p>
+                <a href="9_Automation.zip" class="download-link">Télécharger</a>
+            </div>
+
+            <div class="download-card">
+                <span class="category-badge">4 outils</span>
+                <h3>🔟 Cloud & Infrastructure</h3>
+                <p class="size">1.2 GB</p>
+                <a href="10_Cloud.zip" class="download-link">Télécharger</a>
+            </div>
+
+            <div class="download-card">
+                <span class="category-badge">Index</span>
+                <h3>📋 Index & Générateur</h3>
+                <p class="size">3.6 KB</p>
+                <a href="toolkit_index.zip" class="download-link">Télécharger</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Total:</strong> 28 outils essentiels | <strong>Taille totale:</strong> ~2.8 GB</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Chaque archive contient: METADATA.md, install.sh, et code source complet avec historique Git</p>
+        </div>
+    </div>
+</body>
+</html>
